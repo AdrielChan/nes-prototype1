@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Scanning Products | Professional Solutions</title>
+  <meta http-equiv="refresh" content="0; url=home.html" />
+  <meta name="description" content="Professional 3D scanning products - reverse engineering, inspection, product development. Available in English and Bahasa Indonesia." />
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark-theme');
+      }
+    } catch (e) {
+      // ignore if localStorage is blocked
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <p>If you are not redirected automatically, follow this <a href="home.html">link to Home</a>.</p>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="header-container">
+        <div class="brand">
+          <a href="/" class="site-logo-link" aria-label="3D Scanning Home">
+            <div class="site-logo-container">
+              <img src="web-logo-light-mode.png" alt="3D Scanning Logo" class="site-logo site-logo-light" />
+              <img src="web-logo-dark-mode.png" alt="3D scanning logo text" class="site-logo site-logo-dark" />
+            </div>
+          </a>
+          <p data-i18n="brandSubtitle">Professional 3D Scanning Solutions</p>
+        </div>
+        <div class="header-icons">
+          <a href="tel:+6285927514773" aria-label="Call"></a>
+          <a href="https://maps.google.com" aria-label="Location"></a>
+          <a href="https://wa.me/6285927514773" aria-label="WhatsApp"></a>
+        </div>
+
+        <div class="search-box">
+          <input type="text" placeholder="Search products..." data-i18n-placeholder="searchPlaceholder" />
+          <button type="button" aria-label="Search">
+            <img src="search-white.png" alt="Search">
+          </button>
+        </div>
+        
+      </div>
+    </div>
+
+    <nav class="header-nav main-nav">
+      <div class="header-container">
+        <ul class="main-menu">
+          <li><button type="button" data-main="home" class="main-tab active" data-i18n="navHome">HOME</button></li>
+          <li><button type="button" data-main="products" class="main-tab" data-i18n="navProducts">PRODUCTS</button></li>
+          <li><button type="button" data-main="others" class="main-tab" data-i18n="navOthers">OTHERS</button></li>
+        </ul>
+        <div class="nav-controls">
+          <div class="lang-switcher" aria-label="Language switcher">
+            <button type="button" data-lang="en" class="lang-button active">EN</button>
+            <button type="button" data-lang="id" class="lang-button">ID</button>
+          </div>
+          <div class="theme-switcher">
+            <span id="themeLabel" class="theme-label">Light Mode</span>
+            <label class="theme-switch">
+              <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode" />
+              <span class="theme-slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="header-nav sub-nav">
+      <div class="header-container">
+        <ul class="sub-menu" id="subMenu"></ul>
+        <div class="nav-search-placeholder"></div>
+      </div>
+    </nav>
+
+    <div class="hero-section">
+      <div class="hero-overlay">
+        <h2 data-i18n="heroTitle">3D SCANNING SOLUTIONS</h2>
+        <p data-i18n="heroSubtitle">Precision scanners for inspection, engineering, and quality control</p>
+        <a href="#products" class="button-link" data-i18n="heroCTA">Explore Scanners</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Solutions Section -->
+    <section id="solutions" class="section section-light solutions-section">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="featuredTitle">Scanner Platforms</h2>
+          <p data-i18n="featuredSubtitle">Modular 3D scanners designed for inspection, reverse engineering, and manufacturing.</p>
+        </div>
+        <div class="featured-grid">
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">📡</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature1Title">Metrology Services</h3>
+              <p data-i18n="feature1Text">High-precision 3D scanning & measurement services for inspection and reverse engineering.</p>
+              <a href="#services" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">🔬</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature2Title">Reverse Engineering</h3>
+              <p data-i18n="feature2Text">Complete geometry capture and CAD model generation for product analysis and improvement.</p>
+              <a href="#services" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">✓</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature3Title">Quality Control</h3>
+              <p data-i18n="feature3Text">Automated inspection and dimensional verification for manufacturing excellence.</p>
+              <a href="#services" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">⚙️</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature4Title">Full-Range Solutions</h3>
+              <p data-i18n="feature4Text">From scanning to data processing and deliverable, complete end-to-end support.</p>
+              <a href="#services" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-light">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="aboutTitle">Product Focus</h2>
+          <p data-i18n="aboutDescription">Focused on 3D scanning hardware that adapts to precision measurement and inspection workflows.</p>
+        </div>
+        <div class="about-content">
+          <p data-i18n="aboutText">Our product range is built to deliver repeatable accuracy and fast deployment across manufacturing, aerospace, and tooling applications. The platform is neutral enough to add new scanners and accessories without changing the core message.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-dark">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="servicesTitle">Our Services</h2>
+          <p data-i18n="servicesDescription">Complete 3D scanning and measurement solutions tailored to your needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <h3 data-i18n="service1Title">Portable 3D Scanning</h3>
+            <p data-i18n="service1Text">On-site and in-lab scanning for large assemblies and components.</p>
+          </div>
+          <div class="service-card">
+            <h3 data-i18n="service2Title">Reverse Engineering</h3>
+            <p data-i18n="service2Text">Convert scanned data into engineering-ready CAD models.</p>
+          </div>
+          <div class="service-card">
+            <h3 data-i18n="service3Title">Quality Inspection</h3>
+            <p data-i18n="service3Text">GD&T tolerance verification and dimensional analysis.</p>
+          </div>
+          <div class="service-card">
+            <h3 data-i18n="service4Title">3D Printing Support</h3>
+            <p data-i18n="service4Text">Mesh generation optimized for additive manufacturing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-light">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="productsTitle">Our Scanners</h2>
+          <p data-i18n="productsDescription">Advanced 3D scanning technology trusted by industry leaders</p>
+        </div>
+        <div class="products-grid">
+          <article class="product-box">
+            <div class="product-image"></div>
+            <h3>TrackScan-Pro Series</h3>
+            <p data-i18n="scanner1">Handheld tracker with exceptional accuracy and speed.</p>
+            <a href="#contact" class="button-shop" data-i18n="inquire">INQUIRE NOW</a>
+          </article>
+          <article class="product-box">
+            <div class="product-image"></div>
+            <h3>NimbleTrack Wireless</h3>
+            <p data-i18n="scanner2">Cordless precision scanning for maximum flexibility.</p>
+            <a href="#contact" class="button-shop" data-i18n="inquire">INQUIRE NOW</a>
+          </article>
+          <article class="product-box">
+            <div class="product-image"></div>
+            <h3>MetroScan X</h3>
+            <p data-i18n="scanner3">Metrology-grade system for demanding applications.</p>
+            <a href="#contact" class="button-shop" data-i18n="inquire">INQUIRE NOW</a>
+          </article>
+          <article class="product-box">
+            <div class="product-image"></div>
+            <h3>3DeVOK Laser</h3>
+            <p data-i18n="scanner4">High-speed laser scanning for complex geometries.</p>
+            <a href="#contact" class="button-shop" data-i18n="inquire">INQUIRE NOW</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section id="applications" class="section section-dark">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="applicationsTitle">Industry Applications</h2>
+          <p data-i18n="applicationsDescription">Serving diverse industries with tailored 3D scanning solutions</p>
+        </div>
+        <div class="apps-grid">
+          <div class="app-item">
+            <h3 data-i18n="app1Title">Aerospace</h3>
+            <p data-i18n="app1Text">Complex part inspection and certification support.</p>
+          </div>
+          <div class="app-item">
+            <h3 data-i18n="app2Title">Automotive</h3>
+            <p data-i18n="app2Text">Design validation and production quality control.</p>
+          </div>
+          <div class="app-item">
+            <h3 data-i18n="app3Title">Mold & Die</h3>
+            <p data-i18n="app3Text">Rapid geometry capture for mold repair and optimization.</p>
+          </div>
+          <div class="app-item">
+            <h3 data-i18n="app4Title">Manufacturing</h3>
+            <p data-i18n="app4Text">In-process inspection and dimensional verification.</p>
+          </div>
+          <div class="app-item">
+            <h3 data-i18n="app5Title">Heritage</h3>
+            <p data-i18n="app5Text">3D documentation and restoration of historical artifacts.</p>
+          </div>
+          <div class="app-item">
+            <h3 data-i18n="app6Title">Research</h3>
+            <p data-i18n="app6Text">Academic and industrial research applications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-light contact-section">
+      <div class="contact-container">
+        <div class="contact-map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.0000!2d101.6964!3d3.1390!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4df0000000001:0x0!2zM8KwMDgnMjMuNiJOIDEwMcKwNDEnNDcuMCJF!5e0!3m2!1sen!2smy!4v1234567890" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="contact-content-wrapper">
+          <div class="contact-info">
+            <h3 data-i18n="contactTitle">Contact Us</h3>
+            <p><strong data-i18n="companyName">3D Scan Co</strong></p>
+            <p data-i18n="companyAddress">Professional 3D Scanning Services<br>Malaysia</p>
+            <p><strong>Email:</strong> <a href="mailto:info@3dscanning.com">info@3dscanning.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+6285927514773">+62 859-2751-4773</a></p>
+          </div>
+          <form id="requestForm" class="contact-form" action="#" method="post">
+            <h4 data-i18n="contactFormTitle">Send Message</h4>
+            <div class="form-grid-two-col">
+              <label>
+                <span data-i18n="fieldName">Name*</span>
+                <input type="text" name="name" required />
+              </label>
+              <label>
+                <span data-i18n="fieldPhone">Phone*</span>
+                <input type="tel" name="phone" required />
+              </label>
+            </div>
+            <label>
+              <span data-i18n="fieldEmail">Email*</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span data-i18n="fieldMessage">Message</span>
+              <textarea name="message" rows="4"></textarea>
+            </label>
+            <button type="submit" class="button primary" data-i18n="submitButton">SEND</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-dark">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">What is 3D scanning used for?</summary>
+            <p data-i18n="faq1A">3D scanning captures precise geometry for reverse engineering, quality control, inspection, and product development across multiple industries.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">How accurate is your scanning?</summary>
+            <p data-i18n="faq2A">Our metrology-grade scanners deliver accuracy down to ±0.05mm, suitable for critical industrial applications.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Can you scan large objects?</summary>
+            <p data-i18n="faq3A">Yes, our portable systems can handle objects from small components to large assemblies and industrial equipment.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">What file formats do you deliver?</summary>
+            <p data-i18n="faq4A">We provide point clouds, meshes, and CAD models in formats like STL, IGES, STEP, OBJ, and E57.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="header-container">
+      <p data-i18n="footerText">Copyright © 2026 3D Scan Co. All Rights Reserved. | Professional 3D Scanning Solutions</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-bookmark" href="https://wa.me/6285927514773" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
+    <img src="whatsapp-logo.png" alt="WhatsApp" class="whatsapp-icon" />
+    <span class="whatsapp-text">WhatsApp Me!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

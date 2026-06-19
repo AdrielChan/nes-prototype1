@@ -1,0 +1,312 @@
+const translations = {
+  en: {
+    heroSubtitle: 'Access high-quality 3D scanning services to gain a competitive advantage',
+    heroTitle: '3D Scanning Services',
+    heroDescription: 'SCANOLOGY provides high-precision 3D scanning services for inspections, reverse engineering, product development, and more.',
+    contactButton: 'Ask an Expert',
+    learnMoreButton: 'Learn More',
+    servicesTitle: 'We make 3D scanning simple',
+    servicesDescription: 'Our end-to-end process delivers accurate point clouds and meshes for prototypes, industrial parts, and large-scale assemblies.',
+    serviceCard1Title: 'Full-range Services',
+    serviceCard1Text: 'From scanning to data processing, we support every step of your project.',
+    serviceCard2Title: 'Metrology-grade Accuracy',
+    serviceCard2Text: 'High-precision scanners for demanding industrial measurement requirements.',
+    serviceCard3Title: 'Wide Applications',
+    serviceCard3Text: 'Suitable for manufacturing, aerospace, mold, automotive, and creative industries.',
+    scannersTitle: 'High-tech 3D scanners',
+    scannersDescription: 'Choose from a range of advanced handheld and tracking scanning solutions.',
+    scanner1: 'Fast and accurate tracking for large assemblies.',
+    scanner2: 'Portable metrology-grade scanning for precision tasks.',
+    scanner3: 'Wireless flexibility for on-site scanning.',
+    applicationsTitle: 'Applications of 3D scanning',
+    applicationsDescription: 'Our services cover automotive, aerospace, energy, mold, and non-industry use cases.',
+    app1Title: 'Aerospace',
+    app1Text: 'Inspect and reverse engineer complex aerospace parts quickly.',
+    app2Title: 'Automotive',
+    app2Text: 'Support design, assembly, and quality control workflows.',
+    app3Title: 'Mold',
+    app3Text: 'Capture accurate geometry for mold design and repair.',
+    app4Title: 'Non-industry',
+    app4Text: 'Ideal for art, education, heritage, and research applications.',
+    specialistsTitle: 'Well-trained 3D scanning specialists',
+    specialistsDescription: 'Our team advises on equipment, scanning strategy, and data deliverables.',
+    specialistText: 'Experienced application engineers who ensure optimal performance for every scanning project.',
+    contactTitle: 'Ready for a 3D scan?',
+    contactDescription: 'Leave your details and our team will contact you with a quote and next steps.',
+    companyName: 'SCANOLOGY Services',
+    companyAddress: 'Professional 3D Scanning Solutions<br>Malaysia Office',
+    companyPhone: 'Phone: +60 12 345 6789',
+    companyEmail: 'Email: info@scanology.com',
+    contactFormTitle: 'Contact Us',
+    fieldName: 'Name*',
+    fieldEmail: 'Business Email*',
+    fieldPhone: 'Phone Number',
+    fieldCountry: 'Country',
+    fieldMessage: 'Project Details',
+    fieldNamePlaceholder: 'Enter your full name',
+    fieldEmailPlaceholder: 'Enter your business email',
+    fieldPhonePlaceholder: 'Enter your phone number',
+    fieldCountryPlaceholder: 'Enter your country',
+    fieldMessagePlaceholder: 'Tell us about your project',
+    submitButton: 'Submit Request',
+    casesTitle: 'Case studies',
+    casesDescription: 'Browse real-world 3D scanning projects that improved accuracy and efficiency.',
+    case1Title: 'Laser inspection for industrial casting',
+    case1Text: 'Accurate geometry capture helped repair and validate a large cast component.',
+    case2Title: 'Racing vehicle design and maintenance',
+    case2Text: '3D scanning enabled faster validation of chassis geometry and assembly.',
+    footerText: 'Copyright © 2026 SCANOLOGY. All Rights Reserved.'
+  },
+  id: {
+    heroSubtitle: 'Akses layanan pemindaian 3D berkualitas tinggi untuk mendapatkan keuntungan kompetitif',
+    heroTitle: 'Layanan Pemindaian 3D',
+    heroDescription: 'SCANOLOGY menyediakan layanan pemindaian 3D presisi tinggi untuk inspeksi, rekayasa balik, pengembangan produk, dan lainnya.',
+    contactButton: 'Tanya Ahli',
+    learnMoreButton: 'Pelajari Lebih Lanjut',
+    servicesTitle: 'Kami membuat pemindaian 3D menjadi mudah',
+    servicesDescription: 'Proses menyeluruh kami memberikan point cloud dan mesh akurat untuk prototipe, komponen industri, dan rakitan besar.',
+    serviceCard1Title: 'Layanan Lengkap',
+    serviceCard1Text: 'Dari pemindaian hingga pemrosesan data, kami mendukung setiap tahap proyek Anda.',
+    serviceCard2Title: 'Akurasi Metrologi',
+    serviceCard2Text: 'Pemindai presisi tinggi untuk kebutuhan pengukuran industri yang ketat.',
+    serviceCard3Title: 'Banyak Aplikasi',
+    serviceCard3Text: 'Cocok untuk manufaktur, dirgantara, cetakan, otomotif, dan industri kreatif.',
+    scannersTitle: 'Pemindai 3D Berteknologi Tinggi',
+    scannersDescription: 'Pilih dari beragam solusi pemindaian genggam dan pelacakan canggih.',
+    scanner1: 'Pelacakan cepat dan akurat untuk rakitan besar.',
+    scanner2: 'Pemindaian metrologi portabel untuk tugas presisi.',
+    scanner3: 'Fleksibilitas nirkabel untuk pemindaian di lokasi.',
+    applicationsTitle: 'Aplikasi pemindaian 3D',
+    applicationsDescription: 'Layanan kami mencakup otomotif, dirgantara, energi, cetakan, dan penggunaan non-industri.',
+    app1Title: 'Dirgantara',
+    app1Text: 'Inspeksi dan rekayasa balik bagian dirgantara yang kompleks dengan cepat.',
+    app2Title: 'Otomotif',
+    app2Text: 'Dukung desain, perakitan, dan alur kerja kontrol kualitas.',
+    app3Title: 'Cetakan',
+    app3Text: 'Tangkap geometri akurat untuk desain dan perbaikan cetakan.',
+    app4Title: 'Non-industri',
+    app4Text: 'Ideal untuk seni, pendidikan, warisan, dan aplikasi penelitian.',
+    specialistsTitle: 'Spesialis pemindaian 3D yang terlatih baik',
+    specialistsDescription: 'Tim kami memberi saran tentang peralatan, strategi pemindaian, dan hasil data.',
+    specialistText: 'Insinyur aplikasi berpengalaman yang memastikan kinerja optimal untuk setiap proyek pemindaian.',
+    contactTitle: 'Siap untuk pemindaian 3D?',
+    contactDescription: 'Tinggalkan detail Anda dan tim kami akan menghubungi Anda dengan penawaran dan langkah selanjutnya.',
+    companyName: 'Layanan SCANOLOGY',
+    companyAddress: 'Solusi Pemindaian 3D Profesional<br>Kantor Malaysia',
+    companyPhone: 'Telepon: +60 12 345 6789',
+    companyEmail: 'Email: info@scanology.com',
+    contactFormTitle: 'Hubungi Kami',
+    fieldName: 'Nama*',
+    fieldEmail: 'Email Bisnis*',
+    fieldPhone: 'Nomor Telepon',
+    fieldCountry: 'Negara',
+    fieldMessage: 'Detail Proyek',
+    fieldNamePlaceholder: 'Masukkan nama lengkap Anda',
+    fieldEmailPlaceholder: 'Masukkan email bisnis Anda',
+    fieldPhonePlaceholder: 'Masukkan nomor telepon Anda',
+    fieldCountryPlaceholder: 'Masukkan negara Anda',
+    fieldMessagePlaceholder: 'Ceritakan tentang proyek Anda',
+    submitButton: 'Kirim Permintaan',
+    casesTitle: 'Studi kasus',
+    casesDescription: 'Jelajahi proyek pemindaian 3D nyata yang meningkatkan akurasi dan efisiensi.',
+    case1Title: 'Inspeksi laser untuk pengecoran industri',
+    case1Text: 'Tangkap geometri akurat membantu memperbaiki dan memvalidasi komponen cor besar.',
+    case2Title: 'Desain dan pemeliharaan kendaraan balap',
+    case2Text: 'Pemindaian 3D memungkinkan validasi sasis dan perakitan lebih cepat.',
+    footerText: 'Hak Cipta © 2026 SCANOLOGY. Semua Hak Dilindungi Undang-Undang.'
+  }
+};
+
+function setLanguage(selectedLang) {
+  const elements = document.querySelectorAll('[data-i18n]');
+  elements.forEach((element) => {
+    const key = element.getAttribute('data-i18n');
+    const text = translations[selectedLang][key];
+    if (text) {
+      element.textContent = text;
+    }
+  });
+
+  const placeholders = document.querySelectorAll('[data-i18n-placeholder]');
+  placeholders.forEach((element) => {
+    const key = element.getAttribute('data-i18n-placeholder');
+    const text = translations[selectedLang][key];
+    if (text) {
+      element.placeholder = text;
+    }
+  });
+
+  document.documentElement.lang = selectedLang;
+  localStorage.setItem('scantech-lang', selectedLang);
+
+  document.querySelectorAll('.lang-button').forEach((button) => {
+    button.classList.toggle('active', button.dataset.lang === selectedLang);
+  });
+}
+
+const themeStorageKey = 'scantech-theme';
+
+function setTheme(theme) {
+  const isDark = theme === 'dark';
+  document.documentElement.classList.toggle('dark-theme', isDark);
+  localStorage.setItem(themeStorageKey, theme);
+  const toggle = document.getElementById('themeToggle');
+  if (toggle) {
+    toggle.checked = isDark;
+  }
+}
+
+function toggleTheme() {
+  const currentTheme = document.documentElement.classList.contains('dark-theme') ? 'dark' : 'light';
+  setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+}
+
+const requestsEndpoint = '/api/requests';
+
+function formatDateTime(dateString) {
+  const date = new Date(dateString);
+  return date.toLocaleString(undefined, {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit'
+  });
+}
+
+function renderRequestCards(entries) {
+  const container = document.getElementById('requestsGrid');
+  const message = document.getElementById('requestsMessage');
+  container.innerHTML = '';
+
+  if (!entries || entries.length === 0) {
+    message.textContent = 'No saved requests yet. Submit the form to add a request to the dashboard.';
+    return;
+  }
+
+  message.textContent = '';
+
+  entries.forEach((entry) => {
+    const card = document.createElement('article');
+    card.className = 'request-card';
+    card.innerHTML = `
+      <div class="status-dot ${entry.read ? 'read' : 'unread'}" title="${entry.read ? 'Read' : 'Unread'}"></div>
+      <button class="delete-button" aria-label="Delete request">×</button>
+      <h3>${entry.name || 'Untitled request'}</h3>
+      <p>${entry.message || 'No project details provided.'}</p>
+      <div class="request-meta">
+        <span><strong>Email:</strong> ${entry.email || '-'}</span>
+        <span><strong>Phone:</strong> ${entry.phone || '-'}</span>
+        <span><strong>Country:</strong> ${entry.country || '-'}</span>
+        <span><strong>Submitted:</strong> ${formatDateTime(entry.createdAt)}</span>
+      </div>
+      <button class="toggle-status" type="button">${entry.read ? 'Mark Unread' : 'Mark Read'}</button>
+    `;
+
+    const deleteButton = card.querySelector('.delete-button');
+    deleteButton.addEventListener('click', async () => {
+      await deleteRequest(entry.id);
+    });
+
+    const statusButton = card.querySelector('.toggle-status');
+    statusButton.addEventListener('click', async () => {
+      await toggleRequestRead(entry.id, entry.read);
+    });
+
+    container.appendChild(card);
+  });
+}
+
+async function fetchRequests() {
+  try {
+    const response = await fetch(requestsEndpoint);
+    if (!response.ok) throw new Error('Failed to fetch requests');
+    const data = await response.json();
+    renderRequestCards(data);
+  } catch (error) {
+    const message = document.getElementById('requestsMessage');
+    if (message) message.textContent = 'Unable to load request dashboard. Start the server and refresh the page.';
+    console.warn(error);
+  }
+}
+
+async function submitRequest(formData) {
+  const response = await fetch(requestsEndpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(formData)
+  });
+  if (!response.ok) throw new Error('Failed to submit request');
+  return response.json();
+}
+
+async function toggleRequestRead(id, read) {
+  try {
+    const response = await fetch(`${requestsEndpoint}/${id}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ read: !read })
+    });
+    if (!response.ok) throw new Error('Failed to update request status');
+    await fetchRequests();
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
+async function deleteRequest(id) {
+  try {
+    const response = await fetch(`${requestsEndpoint}/${id}`, {
+      method: 'DELETE'
+    });
+    if (!response.ok) throw new Error('Failed to delete request');
+    await fetchRequests();
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const savedLang = localStorage.getItem('scantech-lang') || 'en';
+  setLanguage(savedLang);
+
+  const savedTheme = localStorage.getItem(themeStorageKey) || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  setTheme(savedTheme);
+
+  document.querySelectorAll('.lang-button').forEach((button) => {
+    button.addEventListener('click', () => {
+      setLanguage(button.dataset.lang);
+    });
+  });
+
+  const themeButton = document.getElementById('themeToggle');
+  if (themeButton) {
+    themeButton.addEventListener('change', () => {
+      setTheme(themeButton.checked ? 'dark' : 'light');
+    });
+  }
+
+  const form = document.getElementById('requestForm');
+  if (form) {
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const formData = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        phone: form.phone.value.trim(),
+        country: form.country.value.trim(),
+        message: form.message.value.trim()
+      };
+
+      try {
+        await submitRequest(formData);
+        form.reset();
+        await fetchRequests();
+      } catch (error) {
+        console.warn(error);
+      }
+    });
+  }
+
+  fetchRequests();
+});

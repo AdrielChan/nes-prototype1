@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Scanning Products | Professional Solutions</title>
+  <meta name="description" content="3D scanning products and solutions page with product platform details." />
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark-theme');
+      }
+    } catch (e) {
+      // ignore if localStorage is blocked
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="header-container">
+        <div class="brand">
+          <a href="home.html" class="site-logo-link" aria-label="3D Scanning Home">
+            <div class="site-logo-container">
+              <img src="web-logo-light-mode.png" alt="3D Scanning Logo" class="site-logo site-logo-light" />
+              <img src="web-logo-dark-mode.png" alt="3D scanning logo text" class="site-logo site-logo-dark" />
+            </div>
+          </a>
+          <p data-i18n="brandSubtitle">Professional 3D Scanning Solutions</p>
+        </div>
+        <div class="header-icons">
+          <a href="tel:+6285927514773" aria-label="Call"></a>
+          <a href="https://maps.google.com" aria-label="Location"></a>
+          <a href="https://wa.me/6285927514773" aria-label="WhatsApp"></a>
+        </div>
+
+        <div class="search-box">
+          <input type="text" placeholder="Search products..." data-i18n-placeholder="searchPlaceholder" />
+          <button type="button" aria-label="Search">
+            <img src="search-white.png" alt="Search" />
+          </button>
+        </div>
+        
+      </div>
+    </div>
+
+    <nav class="header-nav main-nav">
+      <div class="header-container">
+        <ul class="main-menu">
+          <li><a href="home.html" class="main-tab" data-main="home" data-i18n="navHome">HOME</a></li>
+          <li><a href="products.html" class="main-tab active" data-main="products" data-i18n="navProducts">PRODUCTS</a></li>
+          <li><a href="others.html" class="main-tab" data-main="others" data-i18n="navOthers">OTHERS</a></li>
+        </ul>
+        <div class="nav-search-placeholder-main"></div>
+        <div class="nav-controls">
+          <div class="lang-switcher" aria-label="Language switcher">
+            <button type="button" data-lang="en" class="lang-button active" onclick="setLanguage('en')">EN</button>
+            <button type="button" data-lang="id" class="lang-button" onclick="setLanguage('id')">ID</button>
+          </div>
+          <div class="theme-switcher">
+            <span id="themeLabel" class="theme-label">Light Mode</span>
+            <label class="theme-switch">
+              <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode" onchange="toggleTheme(this.checked)" />
+              <span class="theme-slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="header-nav sub-nav">
+      <div class="header-container">
+        <ul class="sub-menu" id="subMenu"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Solutions Section -->
+    <section id="solutions" class="section section-light">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="featuredTitle">Scanner Platforms</h2>
+          <p data-i18n="featuredSubtitle">Modular 3D scanners designed for inspection, reverse engineering, and manufacturing.</p>
+        </div>
+        <div class="featured-grid">
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">📡</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature1Title">Portable Precision</h3>
+              <p data-i18n="feature1Text">Lightweight scanners built for fast setup and on-site measurement.</p>
+              <a href="#products" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">🔬</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature2Title">Metrology Accuracy</h3>
+              <p data-i18n="feature2Text">High-precision capture for engineering validation and quality control.</p>
+              <a href="#products" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">✓</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature3Title">Scan Workflow</h3>
+              <p data-i18n="feature3Text">Tailored scanning workflows for inspection, tooling, and R&D.</p>
+              <a href="#products" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-image">
+              <span class="icon">⚙️</span>
+            </div>
+            <div class="featured-content">
+              <h3 data-i18n="feature4Title">Future Ready</h3>
+              <p data-i18n="feature4Text">A neutral platform that supports new scanners and accessories over time.</p>
+              <a href="#products" class="button-link" data-i18n="learnMore">LEARN MORE</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-dark">
+      <div class="header-container">
+        <div class="section-head">
+          <h2 data-i18n="productsTitle">Our Scanners</h2>
+          <p data-i18n="productsDescription">Advanced 3D scanning technology trusted by industry leaders</p>
+        </div>
+        <div class="products-grid">
+            <article class="product-box" data-category="handheld">
+              <div class="product-logo"><img src="handheld-3d-scanner-logo.png" alt="Handheld 3D Scanner Logo"></div>
+              <h3 data-i18n="handheldTitle">Handheld 3D Scanner</h3>
+            </article>
+            <article class="product-box" data-category="tracking">
+              <div class="product-logo"><img src="tracking-3d-system-logo.png" alt="Tracking 3D System Logo"></div>
+              <h3 data-i18n="trackingTitle">Tracking 3D System</h3>
+            </article>
+            <article class="product-box" data-category="colour">
+              <div class="product-logo"><img src="colour-3d-scanner-logo.png" alt="Colour 3D Scanner Logo"></div>
+              <h3 data-i18n="colourTitle">Colour 3D Scanner</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="product-detail-panel" id="productDetailPanel" aria-hidden="true">
+        <button class="product-detail-close" id="productDetailClose" aria-label="Close product details">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M5.29289 5.29289C5.68342 4.90237 6.31658 4.90237 6.70711 5.29289L12 10.5858L17.2929 5.29289C17.6834 4.90237 18.3166 4.90237 18.7071 5.29289C19.0976 5.68342 19.0976 6.31658 18.7071 6.70711L13.4142 12L18.7071 17.2929C19.0976 17.6834 19.0976 18.3166 18.7071 18.7071C18.3166 19.0976 17.6834 19.0976 17.2929 18.7071L12 13.4142L6.70711 18.7071C6.31658 19.0976 5.68342 19.0976 5.29289 18.7071C4.90237 18.3166 4.90237 17.6834 5.29289 17.2929L10.5858 12L5.29289 6.70711C4.90237 6.31658 4.90237 5.68342 5.29289 5.29289Z" fill="currentColor"/>
+          </svg>
+        </button>
+        <div class="product-detail-content" id="productDetailContent"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="header-container">
+        <p data-i18n="footerText">Copyright © 2026 3D Scan Co. All Rights Reserved. | Professional 3D Scanning Solutions</p>
+      </div>
+    </footer>
+
+    <a class="whatsapp-bookmark" href="https://wa.me/6285927514773" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
+      <img src="whatsapp-logo.png" alt="WhatsApp" class="whatsapp-icon" />
+      <span class="whatsapp-text">WhatsApp Me!</span>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
